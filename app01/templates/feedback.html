@@ -1,0 +1,107 @@
+{% extends 'Layout.html' %}
+{% load static %}
+
+{% block title %}
+    <title>Feedback</title>
+{% endblock %}
+
+{% block special_css %}
+    <style>
+        .feedback-section {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 0 16px;
+            text-align: center;
+        }
+        .feedback-banner {
+            background: #4F81BD;
+            color: white;
+            font-size: 2rem;
+            padding: 32px 0 20px 0;
+            border-radius: 8px 8px 0 0;
+            margin-bottom: 0;
+            letter-spacing: 1px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .feedback-title {
+            font-size: 25px;
+            font-weight: bold;
+            color: #246bb2;
+            margin: 32px 0 12px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .feedback-title .fa-comment-dots {
+            font-size: 1.6em;
+            color: #4F81BD;
+        }
+        .feedback-desc {
+            font-size: 17px;
+            color: #444;
+            margin-bottom: 32px;
+            line-height: 1.7;
+            background: rgba(245,248,252,0.35);
+            padding: 16px 10px;
+            border-radius: 5px;
+        }
+        .qr-image {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 0 auto;
+            border: 2.5px solid #4F81BD;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        }
+        .divider {
+            border: none;
+            border-top: 2px dashed #b1c9e6;
+            margin: 30px 0 24px 0;
+        }
+        .contact-note {
+            margin-top: 22px;
+            font-size: 15px;
+            color: #888;
+        }
+    </style>
+    <!-- Font Awesome for icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+{% endblock %}
+
+{% block content %}
+     <div class="container-fluid">
+        <div class="mt-5 mb-5">
+            <div class="container-fluid text-center" style="background-color: #4F81BD">
+                <div style="height: 60px;color: white;font-size: 35px"> PFTKB Feedback</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="feedback-section">
+        <div class="feedback-title">
+            <i class="fa-solid fa-comment-dots"></i>
+            We Value Your Feedback
+        </div>
+        <div class="feedback-desc">
+            Your opinions and suggestions are vital for improving the <b>Perioperative Fluid Therapy Knowledge Base (PFTKB)</b>.<br>
+            <br>
+            <span style="color:#246bb2;font-weight:500;">Please scan the QR code below or click the link to fill out our survey and help us optimize our platform.</span>
+            <br><br>
+            Thank you for contributing to better perioperative care and knowledge sharing!
+        </div>
+        <hr class="divider">
+        <div>
+            <img src="{% static 'img/QRcode.jpg' %}" alt="Survey QR Code" class="qr-image">
+        </div>
+        <div style="margin-top:24px;">
+            <a href="https://v.wjx.cn/vm/tUpV447.aspx" target="_blank" class="btn btn-primary" style="font-size:18px;padding:8px 26px;">
+                Fill out the survey online
+                <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left:4px;"></i>
+            </a>
+        </div>
+        <div class="contact-note">
+            If you are unable to scan the code, please contact us at <a href="mailto:songjie02_09@163.com">songjie02_09@163.com</a> for assistance.
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,191 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+{% block special_css %}
+<style>
+    .btn-custom {
+        background-color: #4F81BD;
+        color: white;}
+
+@media (max-width: 1399.98px) {
+    .nav-item { margin: 0 0.5rem !important; }
+    #alltitle { font-size: 1.5rem; }
+}
+
+@media (max-width: 1199.98px) {
+    .navbar-nav { max-width: 90vw; overflow-x: auto; }
+    #alltitle { display: none; } /* 小屏幕隐藏标题 */
+}
+
+@media (max-width: 767.98px) {
+    .dropdown-menu {
+        position: static !important;
+        transform: none !important;
+    }
+    .nav-link { white-space: nowrap; }
+}
+
+</style>
+{% endblock %}
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block title %}
+    {% endblock %}
+    <link rel="icon" type="image/x-icon" href="{% static 'img/favicon.png' %}">
+    <link rel="stylesheet" href="{% static 'plugins/bootstrap-4.6.2/css/bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/layout.css' %}">
+
+<style>
+    #alltitle {
+        text-align: center;
+        font-family: '方正舒体', serif;
+        color: white;
+        font-size: 2.0rem;
+        border-color: #4F81BD;
+        text-shadow: 1px 1px 1px #ffffff; /* 水平偏移 垂直偏移 模糊半径 阴影颜色 */
+        font-style: italic; /* 使用斜体 */
+    }
+</style>
+</head>
+
+
+
+
+
+<body>
+
+<div class="">
+    <header class="index-header" style="background-color: #4F81BD ">
+        <a href="/">
+            <img class="bi me-2" src="{% static 'img/logo.png' %}" width="90" height="90">
+        </a>
+        <div  id="alltitle">
+            <b> PFTKB</b>
+        </div>
+
+
+        <div class="menu_nav">
+            <ul>
+                <li>
+                    <a href="/" class="nav-link link-danger" aria-current="page" style="color: white; font-size: 1.1rem">
+                        <b>Home</b>
+                    </a>
+                </li>
+
+                <li class="dropdown">
+                    <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                       aria-expanded="true"><b class="caret" style="color: white; font-size: 1.1rem">Tools</b></a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/recommend/">FT Clinical Assistance Tool</a></li>
+                         <li><a class="dropdown-item" href="/tool/">FT Assessment Parameters Match Tool</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                       aria-expanded="true"><b class="caret" style="color: white; font-size: 1.1rem">Research</b></a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/research/preview/">Preview Information</a></li>
+                         <li><a class="dropdown-item" href="/research/publication/">Publication Information</a></li>
+                         <li><a class="dropdown-item" href="/research/study/">Study Information</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                       aria-expanded="true"><b class="caret" style="color: white; font-size: 1.1rem">Baseline</b></a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/baseline/patient/">Patient Information</a></li>
+                         <li><a class="dropdown-item" href="/baseline/surgery/">Surgery Information</a></li>
+                         <li><a class="dropdown-item" href="/baseline/disease/">Disease Information</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                       aria-expanded="true"><b class="caret" style="color: white; font-size: 1.1rem">Fluid therapy</b></a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/search/1">FT assessment parameters</a></li>
+                         <li><a class="dropdown-item" href="/search/2">FT implementation regimens</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                       aria-expanded="true"><b class="caret" style="color: white; font-size: 1.1rem">Outcomes</b></a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/outcome/complication/">Complications</a></li>
+                         <li><a class="dropdown-item" href="/outcome/hospital/">Length of Hospital Stay</a></li>
+                         <li><a class="dropdown-item" href="/outcome/icu/">ICU occupancy</a></li>
+                        <li><a class="dropdown-item" href="/outcome/mortality/">Mortality</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                       aria-expanded="true"><b class="caret" style="color: white; font-size: 1.1rem">Visual analysis</b></a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="/analysis/publication_year/">Publication Years</a></li>
+                    <li><a class="dropdown-item" href="/analysis/country_dis/">Country Distribution</a></li>
+{#                    <li><a class="dropdown-item" href="/analysis/sankey/">Decision Parameter Sankey</a></li>#}
+                    <li><a class="dropdown-item" href="/analysis/Pie/">Assessment Parameter Pie</a></li>
+{#                    <li><a class="dropdown-item" href="/analysis/graph/">Surgery and Decision Graph</a></li>#}
+                    <li><a class="dropdown-item" href="/analysis/line/">Sample Size and Year Distribution</a></li>
+                    <li><a class="dropdown-item" href="/analysis/polar/">Assessment Parameter for Surgery Type</a></li>
+
+                        <li><a class="dropdown-item" href="/analysis/regimens_pie/">PFT regimens for surgery</a></li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a href="/help/" class="nav-link link-dark" style="color: white; font-size: 1.1rem"><b>Help and Contact</b></a>
+                </li>
+
+                <li>
+                    <a href="/feedback/" class="nav-link link-dark" style="color: white; font-size: 1.1rem"><b>Feedback</b></a>
+                </li>
+            </ul>
+        </div>
+    </header>
+</div>
+{% block content %}
+{% endblock %}
+
+
+
+
+
+
+
+
+
+<div class="">
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top" style="background-color: #4F81BD ">
+        <p class="col-md-4 mb-0 " style="color: white">&copy; 2023 Designed by Mengqiao He</p>
+
+        <a href="/"
+           class="">
+            <img class="bi me-2" src="{% static 'img/logo.png' %}" width="90" height="90">
+        </a>
+                <a href="/"
+           class=" ">
+            <img class="bi me-2" src="{% static 'img/huaxi.png' %}" width="130" height="100">
+        </a>
+
+        <p class="col-md-4 mb-0 " style="color: white">Institutes for Systems Genetics Frontiers Science Center for Disease-related
+            Molecular Network,West China Hospital, Sichuan University</p>
+    </footer>
+</div>
+
+
+<script src="{% static 'js/jquery-3.4.1.min.js' %}"></script>
+{#    <script src="https://unpkg.com/@popperjs/core@2"></script>#}
+<script src="{% static 'plugins/bootstrap-4.6.2/js/bootstrap.bundle.min.js' %}"></script>
+
+{% block special_js %}
+{% endblock %}
+</body>
+</html>

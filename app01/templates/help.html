@@ -1,0 +1,193 @@
+{% extends 'Layout.html' %}
+{% load static %}
+
+{% block title %}
+    <title>Help</title>
+{% endblock %}
+{% block special_css %}
+    <style>
+        #title1 {
+            color: #4F81BD;
+        }
+
+        #title2 {
+            color: black;
+        }
+        .imge{
+            text-align: center;
+        }
+    </style>
+{% endblock %}
+
+
+
+
+{% block content %}
+    <div class="container-fluid">
+        <div class="mt-5 mb-5">
+            <div class="container-fluid text-center" style="background-color: #4F81BD">
+                <div style="height: 60px;color: white;font-size: 35px"> PFTKB Tutorial</div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div>
+            <p style="text-indent:2em;">
+                The web framework of the PFTKB has eight components, including ‘Home’ page, ‘Tools ’ page, ‘Research’ page,‘Baseline’ page,‘Fluid therapy’ page，‘Visual analysis’ page, ‘Contact us’ page and 'Help and contact' page. Functions of PFTKB and usage of each function is as follows:
+            </p>
+        </div>
+
+
+        <div>
+            <div id="title1"><h4>1. Home</h4></div>
+            <p style="text-indent:2em;">
+                The ‘Home’ page for providing brief introduction of PFTKB.The Home page consists of four sections: 1. An introduction to the features of the PFTKB data platform and a welcome message for users. 2. The two main applications of PFTKB, which include the application for evaluating fluid therapy parameters and the application for perioperative fluid therapy planning. 3. The latest statistical analysis of the FT evaluation parameters and plan information included in this data platform. 4. Relevant links to knowledge on intravenous fluid therapy.
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img1.png' %}" style="width: 1200px; height: auto;">
+            </div>
+        </div>
+
+
+        <div>
+            <div id="title1"><h4>2. Tools</h4></div>
+            <p style="text-indent:2em;">
+                The PFTKB data platform offers two auxiliary tools for information on fluid therapy. One is the Clinical Decision Support Tool for Fluid Therapy, and the other is the Fluid Therapy Evaluation Parameter Matching Tool (Fig 2a).
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img2.png' %}" style="width: 1200px; height: auto;">
+            </div>
+
+            <p style="text-indent:2em;">
+                The Clinical Decision Support Tool for Fluid Therapy includes three main functions: basic matching, advanced matching, and professional matching (Fig 2b). Users can search using patient information, surgical information, and parameter information. By clicking "submit," a brief clinical fluid therapy decision support plan is presented. Clicking "detail" generates a personalized fluid therapy decision support prescription along with reference information and supporting evidence (Fig 2c).
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img3.png' %}" style="width: 1200px; height: auto;">
+            </div>
+
+            <p style="text-indent:2em;">
+                In the Fluid Therapy Evaluation Parameter Matching Tool, based on the patient's individual situation, users can select parameter information and surgical information. By clicking "submit," they can obtain the main information of the parameters, and clicking "detail" provides detailed information. Finally, Click”toggle tables/ charts”  to get a diagram  according to the results.(Fig 2d).
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img4.png' %}" style="width: 1200px; height: auto;">
+            </div>
+        </div>
+
+
+         <div>
+            <div id="title1"><h4>3. Research</h4></div>
+            <p style="text-indent:2em;">
+                On the "Research" page, there are three sections of knowledge content: Preview Information, Publication Information, and Study Information. Users can retrieve desired content through keyword searches (Fig 3a). In the Study Information section, clicking "detail" provides detailed study information.
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img5.png' %}" style="width: 1200px; height: auto;">
+            </div>
+             <div class="imge">
+                <img src="{% static 'img/help_img/img6.png' %}" style="width: 1200px; height: auto;">
+            </div>
+        </div>
+
+
+        <div>
+            <div id="title1"><h4>4. Baseline</h4></div>
+            <p style="text-indent:2em;">
+                On the "Baseline" page, Patient Information, Surgery Information, and Disease Information are provided. Important information can be located and retrieved through keyword searches.
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img7.png' %}" style="width: 1200px; height: auto;">
+            </div>
+        </div>
+
+
+
+        <div>
+            <div id="title1"><h4>5. Fluid Therapy</h4></div>
+            <p style="text-indent:2em;">
+                On the "Fluid Therapy" page, PFTKB offers two sections of knowledge content: FT assessment parameter and FT implementation regimen. We provide two different browsing options for users to explore the data: classification browse and keyword browse to search the data collected in PFTKB (Fig 5a). KB.
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img8.png' %}" style="width: 1200px; height: auto;">
+            </div>
+
+
+            <div id="title6"><b>(1) Classification Browse </b></div>
+            <p style="text-indent:2em;">
+                To browse the FT parameter information in PFTKB, first, choose the parameter classification/parameter application you are interested in. Second, the interface will navigate to the information page once you click on one of the results in the result list. By clicking on “PID”, you will obtain more related research reference information about that parameter (Figure 5b).
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img9.png' %}" style="width: 1200px; height: auto;">
+            </div>
+            <p style="text-indent:2em;">
+                To explore the FT implementation regimen information in PFTKB, start by selecting the surgical application or the specific period you are interested in. Once you click on one of the results in the list, the interface will take you to the information page. By clicking on "IFTP," you will access additional research references related to that Intravenous Fluid Therapy Protocol (IFTP) (Figure 5c).
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img10.png' %}" style="width: 1200px; height: auto;">
+            </div>
+
+            <div id="title7"><b>(2) Keyword Browse</b></div>
+            <p style="text-indent:2em;">
+                 The database is searchable by various keywords, including parameter name, PID, PMID, IFTP, group name, classification, application, application for surgery, and application for period. Simply enter a keyword and click the "enter" button to retrieve the results(Fig 5d).
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img11.png' %}" style="width: 1200px; height: auto;">
+            </div>
+        </div>
+
+
+
+
+        <div>
+            <div id="title1"><h4>6. Outcomes</h4></div>
+            <p style="text-indent:2em;">
+                On the Outcomes page, information is provided in four areas: Complication, Length of Hospital Stay, ICU Occupancy, and Mortality. By clicking "detail," you can view all outcome information and reference materials (Fig 6).
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img12.png' %}" style="width: 1200px; height: auto;">
+            </div>
+        </div>
+
+        <div>
+            <div id="title1"><h4>7. Visual Analysis</h4></div>
+            <p style="text-indent:2em;">
+                visual analysis tools assist users to analyze PFTKB data in five types: publication years, country distribution, sample size and year distribution, assessment parameter pie, assessment parameter for surgery and PFT regimen for surgery (Fig 7a). Take the publication years analysis as an example, firstly, users are required to select data to analyze. Then click the ‘submit’ button to generate and visualize the results (Fig 7b).
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img13.png' %}" style="width: 1200px; height: auto;">
+            </div>
+            <div class="imge">
+                <img src="{% static 'img/help_img/img14.png' %}" style="width: 1200px; height: auto;">
+            </div>
+        </div>
+
+
+        <div>
+            <div id="title1"><h4>8. Feedback</h4></div>
+            <p style="text-indent:2em;">
+                The "Feedback" page provides a convenient way for users to share their opinions and suggestions with the PFTKB team. Your input is essential for the continuous improvement of the platform. On this page, you can scan the provided QR code to fill out a short survey. We welcome your feedback regarding website features, data presentation, and any suggestions for new functionalities. All responses will be carefully considered to help us optimize the Perioperative Fluid Therapy Knowledge Base and enhance user experience.
+            </p>
+            <div class="imge">
+                <img src="{% static 'img/QRcode.jpg' %}" style="width: 220px; height: 220px;">
+            </div>
+        </div>
+
+
+        <div>
+            <div id="title1"><h4>9. Contact Us</h4></div>
+                <p style="text-indent:2em;line-height: 30px;font-size: 18px">If you have any problems or suggestions, please
+                contact us using the information provided below. We will respond to your inquiry as soon as possible.</p>
+            <div class="mb-3"><b style="font-size: 20px">Contact Information</b></div>
+            <div style="font-size: 18px">
+                <p><b>Principal Investigator:</b> Prof. Bairong Shen<br>
+                    <b>Email:</b> bairong.shen@scu.edu.cn<br>
+                    <b>Adderess:</b> 10F, Building D5-A, Frontiers Science Center for Disease-related Molecular Network,
+                    No.2222, Xinchuan Road, Gaoxin District, Chengdu<br>
+                    <b>Postcode:</b> 610212<br>
+                    <b>Tel:</b> 028-61528681/028-61528682
+                </p>
+            </div>
+        </div>
+
+
+
+</div>
+{% endblock %}
